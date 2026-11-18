@@ -16,3 +16,4 @@ __pycache__/
 checkpoint-*/
 data/examples/*.jsonl
 runs/
+manuscript/
